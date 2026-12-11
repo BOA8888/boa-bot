@@ -1,0 +1,9 @@
+{
+  "name": "boa-bot",
+  "version": "15.0.0",
+  "main": "boa.js",
+  "dependencies": {
+    "whatsapp-web.js": "^1.26.0",
+    "qrcode-terminal": "^0.12.0"
+  }
+}
